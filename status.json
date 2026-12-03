@@ -1,47 +1,47 @@
 {
-  "checkedAt": "2026-12-02T20:00:04.807Z",
+  "checkedAt": "2026-12-03T20:30:14.411Z",
   "sites": [
     {
       "name": "Google",
       "url": "https://google.com",
       "online": true,
-      "ms": 268
+      "ms": 96
     },
     {
       "name": "GitHub",
       "url": "https://github.com",
       "online": true,
-      "ms": 174
+      "ms": 167
     },
     {
       "name": "Letterboxd",
       "url": "https://letterboxd.com/",
       "online": true,
-      "ms": 95
+      "ms": 97
     },
     {
       "name": "Cloudflare",
       "url": "https://cloudflare.com",
       "online": true,
-      "ms": 54
+      "ms": 58
     },
     {
       "name": "YouTube",
       "url": "https://www.youtube.com/",
-      "online": false,
-      "ms": null
+      "online": true,
+      "ms": 286
     },
     {
       "name": "Claude",
       "url": "https://claude.ai",
       "online": true,
-      "ms": 79
+      "ms": 84
     },
     {
       "name": "AWS East 1",
       "url": "https://health.aws.amazon.com/health/status",
       "online": true,
-      "ms": 322
+      "ms": 253
     }
   ]
 }
